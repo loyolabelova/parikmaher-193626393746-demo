@@ -19,7 +19,7 @@
 :root { --c-canvas: #f4efe6; --c-surface: #fbf8f2; --c-ink: #23222a; --c-ink-soft: #625d66; --c-accent: #2b2a31; --c-accent-ink: #f6f1e8; --c-accent-deep: #2b2a31; --f-display: "Unbounded", "Arial Black", system-ui, sans-serif; --f-text: "Golos Text", "Segoe UI", system-ui, sans-serif; --h1k: 0.8; }
 </style>
 <link rel="stylesheet" href="style-prod.css">
-</head>
+<style>#portfolio{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-top:36px}#portfolio figure:first-child{grid-column:auto}#portfolio img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}body .s-hero__photo{display:none}@media(max-width:760px){.s-hero .s-hero__photo{display:block;margin:16px 0}.s-hero__photo img{display:block;aspect-ratio:2.35;object-fit:cover}#portfolio figcaption{font-size:12px}}</style></head>
 <body class="s-prod" id="top" data-wa="79964320674" data-tg="https://t.me/lotos_71_tula" data-max="">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Лотос</a>
@@ -36,7 +36,7 @@
       <p class="s-lead">Выберите услугу и укажите удобный день и время. Мастер подтвердит возможность записи в ответном сообщении.</p>
       <ul class="s-ticks"><li>Рейтинг 5,0 на Яндекс.Картах · 116 отзывов</li><li>Услуги и цены – по прайсу карточки</li><li>Связь: telegram, whatsapp, vkontakte</li></ul>
       <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 116 отзывов</p>
-      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Нейтральная заглушка изображения; заменить фото студии перед отправкой" loading="lazy" decoding="async"></figure>
+      <figure class="s-hero__photo"><img class="" src="assets/hero.webp" alt="Ресницы" loading="lazy" decoding="async"></figure>
     </div>
     <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-booking data-days="7" data-closed="" data-slots="10:00,12:00,14:00,16:00,18:00" data-message="Здравствуйте! Хочу записаться: {услуга}, {день}, желаемое время – {время}. Подтвердите, пожалуйста, свободное окно." onsubmit="return false">
       <h2 class="s-widget__title">Запрос на запись</h2>
@@ -53,12 +53,13 @@
       <p class="s-send__note" data-s-copied hidden>Текст скопирован – вставьте его в чат.</p>
       
     </form></div>
-    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Нейтральная заглушка изображения; заменить фото студии перед отправкой" decoding="async" fetchpriority="high"></figure>
+    <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/hero.webp" alt="Ресницы" decoding="async" fetchpriority="high"></figure>
   </section>
 
   
 
-  <section class="s-section s-reveal" id="prices">
+  <section class="s-photos s-reveal" id="portfolio" aria-label="Фото из карточки на Яндекс Картах"><figure><img src="assets/salon.webp" alt="Изгиб ресниц"><figcaption>Изгиб ресниц</figcaption></figure><figure><img src="assets/master-2.webp" alt="Брови"><figcaption>Брови</figcaption></figure><figure><img src="assets/coffee.webp" alt="Образ"><figcaption>Образ</figcaption></figure></section>
+<section class="s-section s-reveal" id="prices">
     <header class="s-section__head"><h2>Услуги и цены</h2><p>Список перенесён из карточки Яндекс.Карт. Перед записью уточните актуальность прайса.</p></header>
     <div class="s-board"><div class="s-board__group">
       <h3 class="s-board__title">Прайс карточки</h3>
@@ -80,7 +81,7 @@
     </ol>
   </section>
 
-  <section class="s-photos s-reveal" aria-label="Фото"><figure><img class="" src="assets/salon.webp" alt="Нейтральная заглушка изображения; заменить фото студии перед отправкой" loading="lazy" decoding="async"><figcaption>Место для фото кабинета</figcaption></figure><figure><img class="" src="assets/master-2.webp" alt="Нейтральная заглушка изображения; заменить фото работ перед отправкой" loading="lazy" decoding="async"><figcaption>Место для фото работ мастера</figcaption></figure><figure><img class="" src="assets/coffee.webp" alt="Нейтральная заглушка изображения; заменить фото деталей перед отправкой" loading="lazy" decoding="async"><figcaption>Место для фото деталей процедуры</figcaption></figure></section>
+  
 
   <section class="s-section s-reveal">
     <header class="s-section__head"><h2>Что уточнить перед визитом</h2></header>
